@@ -3,9 +3,11 @@
 Para propor um tutorial neste repositório, basta ir no **[diretório em que os tutoriais devem ser propostos](https://github.com/Forumeiros/Factory/tree/master/propostas)** e procurar por _create new file_:
 
 <div align="center"><img src="https://i.imgur.com/DYJnHyN.png" alt="Passo 1" /></div>
-
+<br />
 Logo após isso, basta colocar o nome do arquivo no modelo:
-```tutorial- [nome do tutorial] /app.js```
+```text
+tutorial-[nome do tutorial]## ## ## /app.js
+```
 
 Por exemplo:
 ```tutorial-como-inserir-botoes-no-sceditor/app.js```
