@@ -1,0 +1,28 @@
+# Como propor um tutorial
+
+Para propor um tutorial neste repositório, basta ir no **[diretório em que os tutoriais devem ser propostos](https://github.com/Forumeiros/Factory/tree/master/propostas)** e procurar por _create new file_:
+
+<div align="center">![Passo 01](https://i.imgur.com/DYJnHyN.png)</div>
+
+Logo após isso, basta colocar o nome do arquivo no modelo:
+```tutorial- [nome do tutorial] /app.js```
+
+Por exemplo:
+```tutorial-como-inserir-botoes-no-sceditor/app.js```
+
+Com isso, você terá criado um **novo diretório** com o seu tutorial, em um arquivo chamado `app.js`.  
+Lembre-se que a extensão `.js` pode variar de acordo com o tutorial.
+Você deverá colocar o código do tutorial na caixa de código logo abaixo do título:
+
+<div align="center">![Passo 02](https://i.imgur.com/i5eaBlm.png)</div>
+
+Após isso, você deverá criar um arquivo, dentro do seu **diretório criado**, como o nome:
+```README.md```
+
+Nesse arquivo você deverá colocar as principais informações sobre o seu tutorial, como sua função, configurações e afins:
+
+<div align="center">![Passo 03](https://i.imgur.com/SxUBGO5.png)</div>
+
+---
+
+Lembre-se que se você tiver uma dúvida, não se esqueça de contatar um **Moderadeiro** ou **Admineiro**.
