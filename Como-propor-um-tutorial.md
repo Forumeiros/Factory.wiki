@@ -16,8 +16,8 @@ Você deverá colocar o código do tutorial na caixa de código logo abaixo do t
 
 <div align="center"><img src="https://i.imgur.com/i5eaBlm.png" alt="Passo 2" /></div>
 <br />
-Após isso, você deverá criar um arquivo, dentro do seu **diretório criado**, como o nome:
-```README.md```
+Após isso, você deverá criar um arquivo, dentro do seu **diretório criado**, com o nome:  
+`README.md`
 
 Nesse arquivo você deverá colocar as principais informações sobre o seu tutorial, como sua função, configurações e afins:
 
