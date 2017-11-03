@@ -4,6 +4,8 @@ Este [repositório](https://github.com/Forumeiros/Factory) tem como finalidade s
 
 O modelo apresentado a seguir é **obrigatório** a fim de organizar e padronizar o ambiente de desenvolvimento neste repositório. Se você tiver dúvidas acerca da postagem de novos tutoriais aqui, por favor, peça ajuda através de um [ticket de ajuda](https://github.com/Forumeiros/Factory/issues/new), ou em qualquer outro canal de comunicação com os moderadores da fábrica.
 
+### [Clique aqui para propor um novo tutorial.](https://github.com/Forumeiros/Factory/new/master/propostas)
+
 ## Propondo Novos Tutoriais
 
 Para propor um novo tutorial, você deverá criar um novo arquivo no **[diretório de propostas](https://github.com/Forumeiros/Factory/tree/master/propostas)** seguindo o modelo explanado abaixo:
@@ -19,7 +21,7 @@ Para criar um diretório como o demonstrado acima — que é um modelo requerido
 
 ### Criar o arquivo principal (`app.extensão`) dentro do diretório com o nome do tutorial:
 
-Para isso, crie novo arquivo <a href="https://github.com/Forumeiros/Factory/new/master/propostas"><strong><font color="red">aqui</font></strong></a> com o nome:
+Para isso, crie novo arquivo **[aqui](https://github.com/Forumeiros/Factory/new/master/propostas)** com o nome:
 
 ```html
 tutorial-nome-do-tutorial/app.extensao
@@ -76,4 +78,4 @@ _No exemplo prático anterior, teríamos:_
 Com isso, você pode propor um novo tutorial para a fábrica.  
 Se você ainda tiver dúvidas, peça ajuda através de um [ticket de ajuda](https://github.com/Forumeiros/Factory/issues/new), ou em qualquer outro canal de comunicação com os moderadores da fábrica.
 
-Aconselhamos também a leitura do **[guia de moderação da fábrica(https://github.com/Forumeiros/Factory/wiki/Guia-de-modera%C3%A7%C3%A3o-da-f%C3%A1brica)**.
+Aconselhamos também a leitura do **[guia de moderação da fábrica](https://github.com/Forumeiros/Factory/wiki/Guia-de-modera%C3%A7%C3%A3o-da-f%C3%A1brica)**.
