@@ -10,9 +10,16 @@ Para propor um novo tutorial, você deverá criar um novo arquivo no **[diretór
 
 > ![Exemplo de Diretório](https://i.imgur.com/3Gg7JFj.png)
 
+Note que os trechos destacados em vermelhos podem ser alterados, isto é, você deve:
+
+* Trocar ***nome-do-tutorial*** pelo nome do tutorial. Mas lembre-se que **ao invés de espaço, usa-se hífen (`-`)**. Além disso, **não de deve usar acentos e/ou caracteres especiais**, mas somente caracteres em letra maiúscula e de `a` até `z`, podendo também incluir números.
+* Trocar `.js` pela extensão do tutorial. Se for `.css`, trocar por `app.css` e assim por diante.
+
 Para criar um diretório como o demonstrado acima — que é um modelo requerido —, deve-se:
 
-\1. Criar um novo arquivo **[aqui](https://github.com/Forumeiros/Factory/tree/master/propostas)** com o nome:
+### Criar o arquivo principal (`app.extensão`):
+
+Para isso, crie novo arquivo **[aqui](https://github.com/Forumeiros/Factory/tree/master/propostas)** com o nome:
 
 `tutorial-nome-do-tutorial/app.js`
 
