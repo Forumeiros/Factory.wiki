@@ -4,7 +4,7 @@ Para propor um tutorial neste repositório, basta ir no **[diretório em que os 
 
 <div align="center"><img src="https://i.imgur.com/DYJnHyN.png" alt="Passo 1" /></div>
 <br />
-Logo após isso, basta colocar o nome do arquivo no modelo:  
+Logo após isso, basta colocar o nome do arquivo no modelo:    
 `tutorial-nome-do-tutorial/app.js`
 
 Por exemplo:  
