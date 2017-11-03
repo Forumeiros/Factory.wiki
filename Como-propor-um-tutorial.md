@@ -1,7 +1,5 @@
-<div align="center">
 ## Como propor um tutorial?
 ### FAQ : Fábrica de Tutoriais do [Fórum dos Fóruns](http://ajuda.forumeiros.com/forum)
-</div>
 
 Este [repositório](https://github.com/Forumeiros/Factory) tem como finalidade servir como Fábrica de Tutoriais para o [Fórum dos Fóruns](http://ajuda.forumeiros.com/forum). Esta documentação explica a forma como novos tutoriais **devem** ser propostos.
 
