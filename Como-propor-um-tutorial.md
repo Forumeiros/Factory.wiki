@@ -21,17 +21,17 @@ Para criar um diretório como o demonstrado acima — que é um modelo requerido
 
 Para isso, crie novo arquivo **[aqui](https://github.com/Forumeiros/Factory/tree/master/propostas)** com o nome:
 
-`tutorial-nome-do-tutorial/app.js`
+`tutorial-nome-do-tutorial/app.extensao`
 
-Note que uma barra foi usada para separar o nome do diretório e o arquivo `app.js`. A barra significa que o arquivo é um filho daquele diretório. Logo, com:
+Note que uma barra foi usada para separar o nome do diretório e o arquivo `app.extensao`. A barra significa que o arquivo é um filho daquele diretório. Logo, com:
 
-`tutorial-nome-do-tutorial/app.js`
+`tutorial-nome-do-tutorial/app.extensao`
 
 Temos uma estrutura como essa:
 ```html
 + [Novo Diretório] tutorial-nome-do-tutorial
 └── +
-    └── [Novo Arquivo] app.js
+    └── [Novo Arquivo] app.extensao
 ```
 
 > Se for um tutorial JavaScript de como adicionar botões no SCEditor, poderíamos usar:  
