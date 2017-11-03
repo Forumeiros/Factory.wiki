@@ -21,11 +21,15 @@ Para criar um diretório como o demonstrado acima — que é um modelo requerido
 
 Para isso, crie novo arquivo **[aqui](https://github.com/Forumeiros/Factory/tree/master/propostas)** com o nome:
 
-`tutorial-nome-do-tutorial/app.extensao`
+```html
+tutorial-nome-do-tutorial/app.extensao
+```
 
 Note que uma barra foi usada para separar o nome do diretório e o arquivo `app.extensao`. A barra significa que o arquivo é um filho daquele diretório. Logo, com:
 
-`tutorial-nome-do-tutorial/app.extensao`
+```html
+tutorial-nome-do-tutorial/app.extensao
+```
 
 Temos uma estrutura como essa:
 ```html
@@ -35,7 +39,9 @@ Temos uma estrutura como essa:
 ```
 
 > Se for um tutorial JavaScript de como adicionar botões no SCEditor, poderíamos usar:  
-> `tutorial-adicionar-botoes-abaixo-do-sceditor/app.js`
+> ```html
+tutorial-adicionar-botoes-abaixo-do-sceditor/app.js
+```
 
 E a estrutura seria:
 ```html
