@@ -4,7 +4,7 @@ Para propor um tutorial neste repositório, basta ir no **[diretório em que os 
 
 <div align="center"><img src="https://i.imgur.com/DYJnHyN.png" alt="Passo 1" /></div>
 <br />
-Logo após isso, basta colocar o nome do arquivo neste padrão:  
+Logo após isso, basta colocar o nome do arquivo neste padrão:<br/>
 `tutorial-como-inserir-botoes-no-sceditor/app.js`
 
 Por exemplo:  
