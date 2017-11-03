@@ -8,16 +8,16 @@ O modelo apresentado a seguir é **obrigatório** a fim de organizar e padroniza
 
 Para propor um novo tutorial, você deverá criar um novo arquivo no **[diretório de propostas](https://github.com/Forumeiros/Factory/tree/master/propostas)** seguindo o modelo explanado abaixo:
 
-> ![Exemplo de Diretório](https://i.imgur.com/3Gg7JFj.png)
+> ![Exemplo de Diretório](https://i.imgur.com/Z5AUBMB.png)
 
 Note que os trechos destacados em vermelhos podem ser alterados, isto é, você deve:
 
 * Trocar ***nome-do-tutorial*** pelo nome do tutorial. Mas lembre-se que **ao invés de espaço, usa-se hífen (`-`)**. Além disso, **não de deve usar acentos e/ou caracteres especiais**, mas somente caracteres em letra maiúscula e de `a` até `z`, podendo também incluir números.
-* Trocar `.js` pela extensão do tutorial. Se for `.css`, trocar por `app.css` e assim por diante.
+* Trocar `.extensão` pela extensão do tutorial. Se for `.css`, trocar o nome do arquivo por `app.css`. Se for `.js`, trocar o nome do arquivo por `app.js`; e assim por diante.
 
 Para criar um diretório como o demonstrado acima — que é um modelo requerido —, deve-se:
 
-### Criar o arquivo principal (`app.extensão`):
+### Criar o arquivo principal (`app.extensão`) dentro do diretório com o nome do tutorial:
 
 Para isso, crie novo arquivo **[aqui](https://github.com/Forumeiros/Factory/tree/master/propostas)** com o nome:
 
@@ -33,3 +33,17 @@ Temos uma estrutura como essa:
 └── +
     └── [Novo Arquivo] app.js
 ```
+
+> Se for um tutorial JavaScript de como adicionar botões no SCEditor, poderíamos usar:  
+> `tutorial-adicionar-botoes-abaixo-do-sceditor/app.js`
+
+E a estrutura seria:
+```html
++ [Novo Diretório] tutorial-adicionar-botoes-abaixo-do-sceditor
+└── +
+    └── [Novo Arquivo] app.js
+```
+
+Mas ainda teríamos que criar o arquivo de explicação (`README.md`), conforme visto no [modelo acima](https://github.com/Forumeiros/Factory/wiki/Como-propor-um-tutorial#propondo-novos-tutoriais).
+
+Para isso, **dentro do diretório criado**, crie mais um arquivo, com o nome `README.md`. Nesse arquivo, você deverá colocar a explicação de como seu tutorial funciona. Além de explicar como instalá-lo. O formato de arquivo é _markdown_. Se você não sabe usá-lo, confira [este guia do _GitHub_, que explica como usar o _markdown_](https://guides.github.com/features/mastering-markdown/).
