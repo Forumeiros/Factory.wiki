@@ -19,7 +19,7 @@ Para criar um diretório como o demonstrado acima — que é um modelo requerido
 
 ### Criar o arquivo principal (`app.extensão`) dentro do diretório com o nome do tutorial:
 
-Para isso, crie novo arquivo **[aqui](https://github.com/Forumeiros/Factory/tree/master/propostas)** com o nome:
+Para isso, crie novo arquivo <a href="https://github.com/Forumeiros/Factory/new/master/propostas"><strong><font color="red">aqui</font></strong></a> com o nome:
 
 ```html
 tutorial-nome-do-tutorial/app.extensao
