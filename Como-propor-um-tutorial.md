@@ -12,7 +12,6 @@ Para propor um novo tutorial, você deverá criar um novo arquivo no **[diretór
 
 Para criar um diretório como o demonstrado acima — que é um modelo requerido —, deve-se:
 
-1. Criar um novo arquivo **[aqui](https://github.com/Forumeiros/Factory/tree/master/propostas)** com o nome:
-```html
+1. Criar um novo arquivo **[aqui](https://github.com/Forumeiros/Factory/tree/master/propostas)** com o nome:```html
 tutorial-nome-do-tutorial/app.js
 ```
