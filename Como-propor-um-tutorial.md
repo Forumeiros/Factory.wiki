@@ -17,4 +17,6 @@ Para criar um diretório como o demonstrado acima — que é um modelo requerido
 Note que uma barra foi usada para separar o nome do diretório e o arquivo `app.js`. A barra significa que o arquivo é um filho daquele diretório. Logo, com: <br /><br /> 
 `tutorial-nome-do-tutorial/app.js` <br /><br />
 Temos uma estrutura como essa:
-oi
+<code><pre>+ [Novo Diretório] tutorial-***nome-do-tutorial***
+└── +
+    └── [Novo Arquivo] app.js</code></pre>
