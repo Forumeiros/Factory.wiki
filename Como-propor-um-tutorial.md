@@ -53,3 +53,27 @@ E a estrutura seria:
 Mas ainda teríamos que criar o arquivo de explicação (`README.md`), conforme visto no [modelo acima](https://github.com/Forumeiros/Factory/wiki/Como-propor-um-tutorial#propondo-novos-tutoriais).
 
 Para isso, **dentro do diretório criado**, crie mais um arquivo, com o nome `README.md`. Nesse arquivo, você deverá colocar a explicação de como seu tutorial funciona. Além de explicar como instalá-lo. O formato de arquivo é _markdown_. Se você não sabe usá-lo, confira [este guia do _GitHub_, que explica como usar o _markdown_](https://guides.github.com/features/mastering-markdown/).
+
+Por fim, teríamos esta estrutura:
+```html
++ tutorial-nome-do-tutorial
+└── +
+    ├── app.extensão
+    |
+    └── [Novo Arquivo] README.md
+```
+
+_No exemplo prático anterior, teríamos:_
+
+```html
++ tutorial-adicionar-botoes-abaixo-do-sceditor
+└── +
+    ├── app.js
+    |
+    └── [Novo Arquivo] README.md
+```
+
+Com isso, você pode propor um novo tutorial para a fábrica.  
+Se você ainda tiver dúvidas, peça ajuda através de um [ticket de ajuda](https://github.com/Forumeiros/Factory/issues/new), ou em qualquer outro canal de comunicação com os moderadores da fábrica.
+
+Aconselhamos também a leitura do **[guia de moderação da fábrica(https://github.com/Forumeiros/Factory/wiki/Guia-de-modera%C3%A7%C3%A3o-da-f%C3%A1brica)**.
