@@ -1,4 +1,4 @@
-### FAQ : Fábrica de Tutoriais do [Fórum dos Fóruns](http://ajuda.forumeiros.com/forum)z
+## FAQ : Fábrica de Tutoriais do [Fórum dos Fóruns](http://ajuda.forumeiros.com/forum)
 
 Este [repositório](https://github.com/Forumeiros/Factory) tem como finalidade servir como Fábrica de Tutoriais para o [Fórum dos Fóruns](http://ajuda.forumeiros.com/forum). Esta documentação explica a forma como novos tutoriais **devem** ser propostos.
 
