@@ -4,7 +4,11 @@ Este [repositório](https://github.com/Forumeiros/Factory) tem como finalidade s
 
 O modelo apresentado a seguir é **obrigatório** a fim de organizar e padronizar o ambiente de desenvolvimento neste repositório. Se você tiver dúvidas acerca da postagem de novos tutoriais aqui, por favor, peça ajuda através de um [ticket de ajuda](https://github.com/Forumeiros/Factory/issues/new), ou em qualquer outro canal de comunicação com os moderadores da fábrica.
 
-### [Clique aqui para propor um novo tutorial.](https://github.com/Forumeiros/Factory/new/master/propostas)
+<div align="center">
+<a href="https://github.com/Forumeiros/Factory/new/master/propostas">
+<img src="https://i.imgur.com/W5zZnrT.png" alt="Clique aqui para propor um novo tutorial" />
+</a>
+</div>
 
 ## Propondo Novos Tutoriais
 
