@@ -38,6 +38,8 @@ Temos uma estrutura como essa:
     └── [Novo Arquivo] app.extensao
 ```
 
+_Um exemplo prático é:_
+
 > Se for um tutorial JavaScript de como adicionar botões no SCEditor, poderíamos usar:  
 > `tutorial-adicionar-botoes-abaixo-do-sceditor/app.js`
 
