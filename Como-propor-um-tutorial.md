@@ -8,12 +8,4 @@ O modelo apresentado a seguir é **obrigatório** a fim de organizar e padroniza
 
 Para propor um novo tutorial, você deverá criar um novo arquivo no **[diretório de propostas](https://github.com/Forumeiros/Factory/tree/master/propostas)** seguindo o modelo explanado abaixo:
 
-```html
-+ [**Novo Diretório**] tutorial-***nome-do-tutorial***
-|
-└── +
-    |
-    ├── [**Novo Arquivo**] app.***js***
-    |
-    └── [**Novo Arquivo**] README.md
-```
+> ![Exemplo de Diretório](https://imgur.com/a/mc20h)
