@@ -39,9 +39,7 @@ Temos uma estrutura como essa:
 ```
 
 > Se for um tutorial JavaScript de como adicionar botões no SCEditor, poderíamos usar:  
-> ```html
-tutorial-adicionar-botoes-abaixo-do-sceditor/app.js
-```
+> `tutorial-adicionar-botoes-abaixo-do-sceditor/app.js`
 
 E a estrutura seria:
 ```html
