@@ -12,11 +12,17 @@ Para propor um novo tutorial, você deverá criar um novo arquivo no **[diretór
 
 Para criar um diretório como o demonstrado acima — que é um modelo requerido —, deve-se:
 
-1. Criar um novo arquivo **[aqui](https://github.com/Forumeiros/Factory/tree/master/propostas)** com o nome: <br /><br />
-`tutorial-nome-do-tutorial/app.js` <br /><br />
-Note que uma barra foi usada para separar o nome do diretório e o arquivo `app.js`. A barra significa que o arquivo é um filho daquele diretório. Logo, com: <br /><br /> 
-`tutorial-nome-do-tutorial/app.js` <br /><br />
+\1. Criar um novo arquivo **[aqui](https://github.com/Forumeiros/Factory/tree/master/propostas)** com o nome:
+
+`tutorial-nome-do-tutorial/app.js`
+
+Note que uma barra foi usada para separar o nome do diretório e o arquivo `app.js`. A barra significa que o arquivo é um filho daquele diretório. Logo, com:
+
+`tutorial-nome-do-tutorial/app.js`
+
 Temos uma estrutura como essa:
-<code><pre>+ [Novo Diretório] tutorial-***nome-do-tutorial***
+```html
++ [Novo Diretório] tutorial-nome-do-tutorial
 └── +
-    └── [Novo Arquivo] app.js</code></pre>
+    └── [Novo Arquivo] app.js
+```
